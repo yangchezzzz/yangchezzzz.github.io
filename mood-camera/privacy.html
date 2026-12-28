@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mood Camera — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+      line-height: 1.65;
+      color: #1c1c1e;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f2f2f7; background: #0d0d0f; }
+      .card { background: #1c1c1e !important; border-color: #2c2c2e !important; }
+      a { color: #ffd60a !important; }
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.18rem; margin-top: 1.8rem; }
+    .meta { color: #8e8e93; font-size: 0.9rem; margin-bottom: 1.6rem; }
+    .card {
+      background: #f5f5f7;
+      border: 1px solid #e5e5ea;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Mood Camera Privacy Policy</h1>
+  <div class="meta">Effective Date: December 28, 2026 · Dayfern Studio · Android &amp; iOS</div>
+
+  <div class="card">
+    <strong>Plain-Language Summary:</strong> Mood Camera requires <strong>no user account</strong> and <strong>never scans your photo library</strong>. Standard camera shooting and live filters run 100% locally on your device. A single photo is sent over encrypted HTTPS to our cloud AI enhancement service <strong>only</strong> after you explicitly opt in and run Mood AI on that specific photo. Your photos are <strong>never</strong> shared with advertising networks.
+  </div>
+
+  <h2>1. Information We Process &amp; Purpose</h2>
+  <ul>
+    <li><strong>Camera &amp; Local Photo Gallery:</strong> Used locally on your device to preview live filters, save captured photos, display your shots, and store non-destructive photo edits (Android MediaStore / local originals and iOS PhotoKit) so you can revert to your original photo anytime.</li>
+    <li><strong>User-Selected Photos &amp; Style Prompts (Optional Cloud AI):</strong> Only when you explicitly accept Cloud AI consent and shoot with an active Mood AI preset (or tap Enhance on a single photo), that specific compressed photo and your style description are transmitted over encrypted HTTPS to generate your color grading recipe or retouched image.</li>
+    <li><strong>Voice Input for Presets (Optional):</strong> When you tap the microphone to describe a custom look preset, Mood Camera uses your device's native speech recognition service (Android <code>SpeechRecognizer</code> or Apple iOS <code>Speech</code>) to transcribe speech into text. Audio recordings are not stored on our servers.</li>
+    <li><strong>Advertising &amp; Diagnostic Data (Google AdMob):</strong> Mood Camera displays fixed, clearly labeled Native Ad cards in non-viewfinder screens (Presets sheet, Album grid, and Settings sheet) and optional Rewarded Video ads when you choose to unlock extra AI Retouch credits. Integrated advertising SDKs (<strong>Google AdMob</strong> on Android; NGM Mediation with Pangle &amp; Google AdMob on iOS) may collect or share device or other IDs (Android Advertising ID / GAID, or iOS IDFA only if you grant App Tracking Transparency permission), IP-derived approximate location, app interactions/ad impression metrics, and crash/diagnostic signals for advertising, analytics, attribution, and fraud prevention.</li>
+  </ul>
+
+  <h2>2. Third-Party Cloud AI Service Disclosure</h2>
+  <p>
+    When you opt in to Cloud AI features, your selected single photo and text prompt are transmitted over HTTPS/TLS via our stateless gateway in Singapore to <strong>Alibaba Cloud Model Studio (DashScope International, Singapore region — Qwen Vision &amp; Image models)</strong> strictly to perform real-time photographic color analysis or image retouching and return the enhanced image to your device.
+  </p>
+  <ul>
+    <li>We do <strong>not</strong> use your photos to identify you, build user profiles, or serve targeted advertising.</li>
+    <li>Our stateless gateway holds no persistent database of your photos; image bytes are processed transiently in memory solely to fulfill your request.</li>
+  </ul>
+
+  <h2>3. Advertising Choices &amp; Privacy Controls</h2>
+  <p>
+    Mood Camera keeps the live camera viewfinder and launch flow free of ads. Native Ad cards appear only in fixed non-viewfinder slots, and Rewarded Video ads are strictly opt-in.
+  </p>
+  <ul>
+    <li><strong>Android Advertising ID (GAID):</strong> You can reset or delete your Advertising ID anytime in <em>Android Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>).</li>
+    <li><strong>iOS App Tracking Transparency (ATT):</strong> On iOS, cross-app tracking identifiers (IDFA) are accessed only if you grant ATT permission, which you can revoke anytime in <em>iOS Settings → Privacy &amp; Security → Tracking</em>.</li>
+    <li>For details on how Google processes advertising data, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.</li>
+  </ul>
+
+  <h2>4. Children's Privacy</h2>
+  <p>
+    Mood Camera is intended for users aged 13 and older and is not directed to children under 13. We do not knowingly collect personal information from children under 13.
+  </p>
+
+  <h2>5. Your Control &amp; Data Deletion</h2>
+  <ul>
+    <li><strong>No User Account:</strong> Mood Camera has no login or cloud user accounts. Uninstalling the app or clearing app storage removes all local presets, language settings, and credit counters.</li>
+    <li><strong>Cloud AI Opt-In &amp; One-Tap Revocation:</strong> You can revoke Cloud AI consent anytime inside <em>Mood Camera → Settings → Cloud AI Photo Processing</em>.</li>
+    <li><strong>System Permissions:</strong> You may manage Camera, Photos/Media, and Microphone permissions anytime in your device's system Settings.</li>
+    <li><strong>Photo Deletion &amp; Revert:</strong> All original and enhanced photos remain under your full control in your device gallery.</li>
+  </ul>
+
+  <h2>6. Contact Us</h2>
+  <p>
+    If you have any privacy questions or data inquiries, please contact Dayfern Studio at
+    <a href="mailto:support@dayfernstudio.top">support@dayfernstudio.top</a> or visit our
+    <a href="support.html">Technical Support page</a>.
+  </p>
+</body>
+</html>
